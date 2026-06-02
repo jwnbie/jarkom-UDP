@@ -24,7 +24,7 @@ Antarmuka client memodelkan simulasi sistem komunikasi radio pit-wall Formula 1 
 
 ### 3. Port Jaringan (Server Statis vs Client Ephemeral)
 * **Port Server (9973):** Bersifat sepenuhnya statis agar semua node client yang masuk memiliki koordinat tujuan yang pasti dan konstan.
-* **Port Client (50933 & 61350):** Merupakan Port Ephemeral yang dialokasikan secara otomatis oleh kernel Sistem Operasi Windows saat runtime eksekusi untuk melacak setiap thread terminal individu yang berbagi alamat IP yang sama.
+* **Port Client (64226 & 52328):** Merupakan Port Ephemeral yang dialokasikan secara otomatis oleh kernel Sistem Operasi Windows saat runtime eksekusi untuk melacak setiap thread terminal individu yang berbagi alamat IP yang sama.
 
 ---
 
